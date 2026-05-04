@@ -68,11 +68,11 @@ def detection(audio, kw):
 
 # input
 inputs = [
-    gr.inputs.Audio(source="microphone", type="filepath", label='Input audio'),
+    gr.Audio(sources=["microphone"], type="filepath", label='Input audio'),
     gr.Radio(['hixiaowen', 'nihaowenwen', 'none'], label='kw')
 ]
 
-output = gr.outputs.Textbox(label="Output Result")
+output = gr.Textbox(label="Output Result")
 
 examples = [
     ['examples/gongqu-4.5_0000.wav', 'none'],
